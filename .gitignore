@@ -56,3 +56,6 @@ android/app/release-key.jks
 firebase-debug.log
 *.zip
 !android/key.properties.example
+
+# Gradle build reports
+android/build/
