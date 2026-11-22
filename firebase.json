@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "labra-d93c2",
+          "appId": "1:1045042718725:android:12ed2c587124d05b17946c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "labra-d93c2",
+          "configurations": {
+            "android": "1:1045042718725:android:12ed2c587124d05b17946c",
+            "web": "1:1045042718725:web:84e151588667e34217946c"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "eur3",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

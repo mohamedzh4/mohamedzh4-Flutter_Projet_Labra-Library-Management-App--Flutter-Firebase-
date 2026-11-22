@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "810301392976",
+    "project_id": "labra-1b4a5",
+    "storage_bucket": "labra-1b4a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810301392976:android:9bdedd9de2105263ee6955",
+        "android_client_info": {
+          "package_name": "com.labra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrqey5hKXxpYAf6Ci6Z1Vhfvty3_P49FE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

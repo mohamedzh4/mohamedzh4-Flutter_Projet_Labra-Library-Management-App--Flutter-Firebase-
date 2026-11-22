@@ -1,0 +1,78 @@
+name: labra
+version: 1.0.0+1
+publish_to: none
+description: A smart, simple library companion for students and librarians.
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_core: ^4.11.0
+  firebase_auth: ^6.5.4
+  cloud_firestore: ^6.6.0
+  firebase_messaging: ^16.4.1
+  firebase_app_check: ^0.4.5
+  
+  # State Management
+  flutter_riverpod: ^2.4.10
+  riverpod_annotation: ^2.3.4
+  
+  # Routing
+  go_router: ^13.0.1
+  
+  # UI & UX
+  google_fonts: ^6.1.0
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  flutter_rating_bar: ^4.0.1
+  lottie: ^3.0.0
+  flutter_slidable: ^3.0.1
+  
+  # Local Notifications
+  flutter_local_notifications: ^22.0.1
+  
+  # Utils
+  intl: ^0.19.0
+  equatable: ^2.0.5
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  uuid: ^4.3.3
+  shared_preferences: ^2.2.2
+  connectivity_plus: ^5.0.2
+  
+  # Animation
+  animations: ^2.0.11
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  font_awesome_flutter: ^10.7.0
+  url_launcher: ^6.3.2
+
+dependency_overrides:
+  meta: ^1.12.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.8
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.10
+  custom_lint: ^0.6.0
+  riverpod_lint: ^2.3.9
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/avatars/
